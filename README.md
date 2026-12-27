@@ -104,7 +104,7 @@ CodeAlpha_Credit_Scoring_Model/
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/] [https://github.com/rohitramana/CodeAlpha_Credit_Scoring_Model.git]
+   git clone [https://github.com/rohitramana/CodeAlpha_Credit_Scoring_Model.git]
    cd CodeAlpha_Credit_Scoring_Model
    ```
 
